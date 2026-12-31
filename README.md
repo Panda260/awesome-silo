@@ -41,6 +41,7 @@ The links are maintained in [related.txt](related.txt), and GitHub descriptions 
 <!-- related-projects:start -->
 - [CrossWatch](https://github.com/cenodude/CrossWatch) - CrossWatch (CW) tracks what you watch through Watcher and syncs your watchlists, ratings, history, playback progress and collections across supported media servers and trackers.
 - [FreeBSD Silo plugin catalog](https://github.com/mvanbaak/silo-plugins-freebsd) - This repository cross-compiles Silo's official plugin catalog for FreeBSD and republishes it in a catalog Silo can consume.
+- [Posterizarr](https://github.com/fscorrupt/posterizarr) - Automated artwork maker & native Dynamic Overlays for Plex, Jellyfin, Emby & Silo.
 - [Seasonal episode lists](https://github.com/outragedpeanut/silo-seasonal-lists) - Seasonal episode lists for use with the Silo Seasonal Episodes plugin.
 - [Silo Badges](https://github.com/Sietsevdm/silo-badges) - Browse Nuvio Badges, compare artwork against dark and light backgrounds, and import compatible value images into Silo server defaults. This independent companion runs alongside Silo and uses its API v2. No access to Silo's files or database is needed.
 - [Siloquy](https://github.com/BEisem/siloquy) - Discord companion bot for Silo: live server stats as voice-channel counters, plus an optional @Watching role for members who are playing something.
