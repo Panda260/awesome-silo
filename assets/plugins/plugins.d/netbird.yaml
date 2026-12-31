@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../schema.json
+owners:
+  - Panda260
+
+manifests:
+  - id: panda260-netbird
+    tier: other
+    category: network
+    url: https://raw.githubusercontent.com/Panda260/silo-plugin-netbird/main/manifest.json

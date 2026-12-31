@@ -109,6 +109,7 @@ To make changes, please edit those YAML files instead.
 | Name | Tier | OSS | Description |
 | ---- | ---- | --- | ----------- |
 | [Tailscale](https://github.com/Silo-Community/silo-plugin-tailscale) | 👥 Community | ✅ | Reach Silo through your tailnet without opening public ports. |
+| [NetBird](https://github.com/Panda260/silo-plugin-netbird) | Other | ✅ | Reach Silo through your NetBird network without opening public ports. |
 
 ## Unsupported Plugins
 
