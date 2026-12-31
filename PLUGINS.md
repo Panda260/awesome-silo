@@ -92,6 +92,7 @@ To make changes, please edit those YAML files instead.
 | [Apple Podcasts Metadata](https://github.com/apoapostolov/apos-silo-plugins/tree/main/plugins/metadata-apple-podcasts) | Other | ✅ | Match podcast shows against the Apple Podcasts directory and fill in the description, publisher, genre, language, and square cover art. |
 | [Apple TV Artwork](https://github.com/Artic0din/silo-plugin-metadata-apple) | Other | ✅ | Choose Apple TV artwork in Silo's image picker. |
 | [AURA Artwork](https://github.com/Artic0din/silo-plugin-metadata-aura) | Other | ✅ | Choose MediUX artwork from AURA in Silo's image picker. |
+| [BetterPosters](https://github.com/Panda260/silo-plugin-metadata-betterposters) | Other | ✅ | Styled movie and series posters from btttr.cc, with rating, genre and quality badges. |
 | [ComicInfo Metadata](https://github.com/apoapostolov/apos-silo-plugins/tree/main/plugins/metadata-comicinfo) | Other | ✅ | Enrich mainstream comics from a local Grand Comics Database dump, ComicVine, or Metron, with a filename fallback when no source answers. |
 | [fanart.tv Artwork](https://github.com/blurbery/silo-plugin-metadata-fanarttv) | Other | ✅ | Posters, backgrounds, logos, clear art, disc art, banners, thumbs and season posters from fanart.tv. |
 | [Hardcover Metadata](https://github.com/totza2010/silo-plugin-metadata-hardcover) | Other | ✅ | Book metadata from Hardcover: authors, series, covers, publishers, and genres from one source. |
