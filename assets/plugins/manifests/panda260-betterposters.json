@@ -1,0 +1,15 @@
+{
+  "source": "https://raw.githubusercontent.com/Panda260/silo-plugin-metadata-betterposters/main/manifest.json",
+  "plugins": [
+    {
+      "id": "panda260.betterposters",
+      "name": "BetterPosters",
+      "summary": "Styled movie and series posters from btttr.cc, with rating, genre and quality badges.",
+      "repo_url": "https://github.com/Panda260/silo-plugin-metadata-betterposters",
+      "capabilities": [
+        "metadata_provider.v1",
+        "http_routes.v1"
+      ]
+    }
+  ]
+}
