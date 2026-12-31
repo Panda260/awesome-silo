@@ -166,6 +166,23 @@ clients:
         owner: Pedrod86
         repo: Relay-Media-silo-build
 
+  - name: "Auger"
+    targets: [Tizen]
+    types: [Native]
+    oss: https://github.com/threadalus/Auger-Tizen
+    official: false
+    beta: false
+    price:
+      free: true
+      paid: false
+    downloads:
+      - type: github
+        owner: threadalus
+        repo: Auger-Tizen
+      - type: shield
+        label: Apps2Samsung
+        url: https://github.com/Apps2Samsung/Apps2Samsung
+
   - name: "Swiftfin"
     targets: [iOS, AppleTV]
     types: [Compatible]
