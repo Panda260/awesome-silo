@@ -984,6 +984,22 @@ clients:
         text: Github
         url: https://github.com/im85288/KodiConnectForSilo/releases
 
+  - name: rushes
+    targets:
+      - Linux
+    types:
+      - Native
+    website: https://github.com/Xeriioo/rushes
+    oss: https://github.com/Xeriioo/rushes
+    official: false
+    price:
+      free: true
+      paid: false
+    downloads:
+      - type: text
+        text: Github
+        url: https://github.com/Xeriioo/rushes/releases
+
 targets:
   - key: Browser
     display: "🌎 Browser-Based"
