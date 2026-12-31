@@ -1000,7 +1000,7 @@ clients:
         text: Github
         url: https://github.com/altheus/Luge/releases
 
-- name: rushes
+  - name: rushes
     targets:
       - Linux
     types:
